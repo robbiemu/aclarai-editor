@@ -1,15 +1,14 @@
 # aclarai-editor
 
-Version 1 plans paragraph edits locally and in memory. It has no provider,
+The v1 interface plans paragraph edits locally and in memory. It has no provider,
 inference client, vault access or approval authority. It requires Python 3.11+
 and the v1 contracts and reasoning packages.
 
-From this checkout, with the other repositories alongside it, run these
-commands in a fresh virtual environment.
+For the 0.2.0 beta, use the offline wheelhouse or, once published, run
+this command in a fresh virtual environment.
 
 ```sh
-python -m pip install ../aclarai-contracts ../aclarai-reasoning '.[test]'
-python -m pytest tests
+python -m pip install aclarai-editor==0.2.0
 ```
 
 Call `plan_edits(evidence, passages, links)` with a complete, revalidated export,
@@ -33,3 +32,5 @@ revisions. Every edit still carries exact target and supporting paragraphs,
 a rationale and limits. The host and publisher own link verification, diffing,
 freshness checks, explicit approval, backup, application and rollback. No
 local comparison, identifier, text or inferred link should travel upstream.
+
+The legacy Markdown transformations live in `aclarai_editor.legacy_markdown`. The host selects when to use them. Run `python -m pytest tests` against the installed package from a source distribution with its test extra.
