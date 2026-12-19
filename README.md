@@ -4,11 +4,11 @@ The v1 interface plans paragraph edits locally and in memory. It has no provider
 inference client, vault access or approval authority. It requires Python 3.11+
 and the v1 contracts and reasoning packages.
 
-For the 0.2.0 beta, use the offline wheelhouse or, once published, run
+For the 0.2.1 beta, use the offline wheelhouse or, once published, run
 this command in a fresh virtual environment.
 
 ```sh
-python -m pip install aclarai-editor==0.2.0
+python -m pip install aclarai-editor==0.2.1
 ```
 
 Call `plan_edits(evidence, passages, links)` with a complete, revalidated export,

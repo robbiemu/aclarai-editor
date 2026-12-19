@@ -1,5 +1,9 @@
 # aclarai-editor changelog
 
+## 0.2.1 · Reasoning compatibility
+
+- Pin the coordinated reasoning 0.2.1 release with revised observation excerpts. Editorial planning and local-only review behavior are unchanged.
+
 ## 0.2.0 · Coordinated beta
 
 - Plan linked paragraph edits from validated evidence and exact local spans, with scoped rationale and uncertainty.
