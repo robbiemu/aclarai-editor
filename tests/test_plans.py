@@ -143,6 +143,8 @@ def test_stable_group_reordering_and_validation():
             (replace(notes[0], role=role), *notes[1:]), {"trial": "study"}
         ).items
     assert not planning(ORIGINAL, OLD + " <!-- aclarai:applied -->", NOTE, OTHER).items
+    for marker in ("aclarai-generated", "hindsight-generated"):
+        assert not planning(ORIGINAL, OLD + " " + marker, NOTE, OTHER).items
 
 
 @pytest.mark.parametrize(

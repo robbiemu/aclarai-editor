@@ -1,20 +1,22 @@
 # aclarai-editor
 
-The v1 interface plans paragraph edits locally and in memory. It has no provider,
-inference client, vault access or approval authority. It requires Python 3.11+
-and the v1 contracts and reasoning packages.
+This library proposes paragraph edits for people reviewing a Hindsight or Neo4j workspace in [aclarai](https://github.com/robbiemu/aclarai). It compares passages in memory. The user decides whether to apply a group. Ordinary chat publication leaves handwritten notes alone.
 
-For the 0.2.0 beta, use the offline wheelhouse or, once published, run
-this command in a fresh virtual environment.
+## Install the planner
+
+The default client includes the editor. For standalone development on Python 3.11+, use a fresh environment and the extracted 0.4.1 kit. This version requires `aclarai-contracts==0.4.0` and `aclarai-reasoning==0.4.1`. The host links edits to source summaries. Generated subject and concept pages stay outside the set of editable notes.
 
 ```sh
-python -m pip install aclarai-editor==0.2.0
+python -m pip install --no-index --find-links ./wheels aclarai-editor==0.4.1
 ```
+
+## Prepare a proposal
 
 Call `plan_edits(evidence, passages, links)` with a complete, revalidated export,
 original human paragraphs and a mapping from evidence unit ID to verified
 generated reference path without the Markdown extension. The host must exclude
-generated notes and annotations before supplying paragraphs. Each paragraph
+generated notes and annotations before supplying paragraphs. Both
+`aclarai-generated` and `hindsight-generated` mark generated material. Each paragraph
 uses exact character offsets and a file revision. The planner rejects mixed or
 overlapping snapshots and unresolved destinations.
 
