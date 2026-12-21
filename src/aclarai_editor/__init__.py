@@ -122,7 +122,7 @@ def plan_edits(
     previous = None
     for p in paragraphs:
         if p.role.lower() in {"generated", "annotation"} or re.search(
-            r"<!--\s*aclarai|hindsight-generated", p.text, re.IGNORECASE
+            r"<!--\s*aclarai|(?:hindsight|aclarai)-generated", p.text, re.IGNORECASE
         ):
             continue
         if (
