@@ -4,10 +4,10 @@ This library proposes paragraph edits for people reviewing a Hindsight or Neo4j 
 
 ## Install the planner
 
-The default client includes the editor. For standalone development on Python 3.11+, use a fresh environment and the extracted 0.4.0 kit. The editor pins the matching contracts and reasoning packages.
+The default client includes the editor. For standalone development on Python 3.11+, use a fresh environment and the extracted 0.4.1 kit. This version requires `aclarai-contracts==0.4.0` and `aclarai-reasoning==0.4.1`. The host links edits to source summaries. Generated subject and concept pages stay outside the set of editable notes.
 
 ```sh
-python -m pip install --no-index --find-links ./wheels aclarai-editor==0.4.0
+python -m pip install --no-index --find-links ./wheels aclarai-editor==0.4.1
 ```
 
 ## Prepare a proposal

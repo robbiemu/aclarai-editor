@@ -1,5 +1,9 @@
 # aclarai-editor changelog
 
+## 0.4.1 · Restored higher-tier documentation
+
+- Pin the reasoning library used by the 0.4.1 host. Preserve source-summary links and exclusions for generated notes. The paragraph planning API is unchanged.
+
 ## 0.4.0 · Generated page exclusions
 
 - Exclude `aclarai-generated` alongside the existing Hindsight marker from local proposals. Keep grouping, review and approval separate from chat publication.
