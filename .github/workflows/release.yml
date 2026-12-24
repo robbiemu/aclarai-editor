@@ -64,7 +64,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: robbiemu/aclarai-reasoning
-          ref: 1f3666dde306916f77eb0c22cefe15136dbc9adc
+          ref: 9bc2e002c4ca24910354afbe2d0bf1af629f1e61
           path: inputs/aclarai-reasoning
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
