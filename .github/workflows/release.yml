@@ -58,7 +58,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           repository: robbiemu/aclarai-contracts
-          ref: 9eb806d177f7152054d75ea280b1731353ecb0af
+          ref: ab1c707ee556f7b1d84ddfd8b98bef4af7a29806
           path: inputs/aclarai-contracts
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
