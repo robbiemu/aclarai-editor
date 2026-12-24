@@ -1,5 +1,9 @@
 # aclarai-editor changelog
 
+## 0.4.3 · Coordinated dependency update
+
+- Pin aclarai-reasoning 0.4.3 for the 0.6.3 client. Editorial behavior is unchanged.
+
 ## 0.4.2 · Resumable source analysis
 
 - Pin aclarai-reasoning 0.4.2 for the coordinated 0.6.2 client. Editor behavior is unchanged.
