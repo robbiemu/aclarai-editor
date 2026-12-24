@@ -1,5 +1,9 @@
 # aclarai-editor changelog
 
+## 0.4.2 · Resumable source analysis
+
+- Pin aclarai-reasoning 0.4.2 for the coordinated 0.6.2 client. Editor behavior is unchanged.
+
 ## 0.4.1 · Restored higher-tier documentation
 
 - Pin the reasoning library used by the 0.4.1 host. Preserve source-summary links and exclusions for generated notes. The paragraph planning API is unchanged.
